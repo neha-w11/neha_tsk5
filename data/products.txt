@@ -1,0 +1,7 @@
+computer network - ₹150
+computer network,150,60
+c programming,120,5
+quantitve aptitude,200,0
+quantitive aptitude,250,0
+java,200,0
+java,100,30

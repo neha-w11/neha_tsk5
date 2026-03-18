@@ -1,0 +1,8 @@
+User: misba, Book: java, Author: j m keynes , Quantity: 55, Amount: ₹11000
+User: misba, Book: computer network, Author: r.k madhan, Quantity: 55, Amount: ₹11000
+User: khushi, Product: c programming, Quantity: 20, Amount: ₹2400
+User: amreen, Book: quantitve aptitude, Quantity: 40, Amount: ₹8000
+User: rajini, Book: c++ programming, Quantity: 45, Amount: ₹9000
+User: misba, Book: quantitive aptitude, Quantity: 40, Amount: ₹10000
+misba,java,200,30,6000
+amreen,c++ programming,200,2,400
