@@ -6,7 +6,7 @@ import java.util.*;
 
 public class FileUtil {
 
-    // 📖 Read File
+
     public static List<String> readFile(String path) {
         try {
             return Files.readAllLines(Paths.get(path));
@@ -15,7 +15,7 @@ public class FileUtil {
         }
     }
 
-    // ➕ Append Line
+   
     public static void appendLine(String path, String line) {
         try {
             Files.write(Paths.get(path),
@@ -27,7 +27,7 @@ public class FileUtil {
         }
     }
 
-    // ❌ Delete Product (Set quantity to 0 instead of removing)
+    
     public static void deleteLine(String path, String keyword) {
         try {
             List<String> lines = Files.readAllLines(Paths.get(path));
@@ -57,7 +57,7 @@ public class FileUtil {
         }
     }
 
-    // 🔄 UPDATE PRODUCT QUANTITY (THIS WAS MISSING OR NOT COMPILED)
+    
     public static void updateQuantity(String path, String productName, int newQty) {
         try {
             List<String> lines = Files.readAllLines(Paths.get(path));

@@ -73,7 +73,7 @@ public class UserDashboard extends JFrame {
                     if (name.equalsIgnoreCase(productName)) {
                         found = true;
 
-                        // ✅ OUT OF STOCK CHECK
+                        
                         if (availableQty <= 0) {
                             JOptionPane.showMessageDialog(this, "This book is out of stock!");
                             return;
@@ -84,7 +84,7 @@ public class UserDashboard extends JFrame {
                             return;
                         }
 
-                        // 💳 Payment Simulation
+                       
                         String cardNumber = JOptionPane.showInputDialog(this, "Enter Card Number:");
                         String cvv = JOptionPane.showInputDialog(this, "Enter CVV:");
                         String expiry = JOptionPane.showInputDialog(this, "Enter Expiry Date (MM/YY):");

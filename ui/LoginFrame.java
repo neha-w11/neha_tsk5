@@ -70,7 +70,7 @@ public class LoginFrame extends JFrame {
     String pass = new String(passField.getPassword()).trim();
     String role = roleBox.getSelectedItem().toString();
 
-    // ✅ ADMIN LOGIN CHECK
+    
     if (role.equals("Admin")) {
 
         if (user.equals("admin@library.com") && pass.equals("Admin@123")) {
@@ -81,12 +81,9 @@ public class LoginFrame extends JFrame {
             JOptionPane.showMessageDialog(this, "Invalid Admin Credentials!");
         }
 
-        return;   // 🔴 VERY IMPORTANT (stops user logic from running)
+        return;  
     }
 
-    // 👤 USER LOGIN LOGIC
-
-    // 🚫 Check if user was deleted
     List<String> deletedUsers = FileUtil.readFile("data/deleted_users.txt");
 
     for (String d : deletedUsers) {
